@@ -4,6 +4,10 @@ Galeria de imagens criada para praticar consumo de APIs e JavaScript no navegado
 
 O projeto utiliza a API do Pixabay para pesquisar imagens por palavra-chave e apresenta os resultados em uma galeria responsiva. É possível navegar entre páginas e buscar novamente clicando em uma das tags exibidas sobre cada imagem.
 
+## Demonstração
+
+[Acessar o projeto](https://maria-elane7.github.io/pixabay-api/)
+
 ## Funcionalidades
 
 - Busca de imagens pela API do Pixabay
